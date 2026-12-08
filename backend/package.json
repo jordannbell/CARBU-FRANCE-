@@ -20,20 +20,20 @@
     "check:routing": "node --env-file=.env scripts/check-routing.mjs"
   },
   "dependencies": {
-    "@fastify/cors": "^11.0.0",
-    "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.1",
-    "fastify": "^5.0.0",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
+    "fastify": "^5.12.8",
     "tsx": "^4.23.15",
     "zod": "^3.24.0"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@types/node": "^24.19.4",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9.39.5",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "typescript": "^5.7.0",
-    "typescript-eslint": "^8.71.2",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^5.0.5"
   }
 }
